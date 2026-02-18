@@ -88,15 +88,6 @@
 
 ---
 
-## 🗂️ GitHub Highlights
-
-<div align="center">
-
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kareem-aboalnoor&layout=compact&theme=github_dark_dimmed&hide_border=true&border_radius=15)  
-![Kareem Aboalnoor's GitHub Stats](https://github-readme-stats.vercel.app/api?username=kareem-aboalnoor&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15) 
-
----
-
 ## 📡 Reach & Stats  
 
 <div align="center" style="margin: 40px 0;">
