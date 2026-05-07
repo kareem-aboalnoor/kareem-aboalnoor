@@ -17,18 +17,31 @@
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kareem-aboalnoor-a14a562b1" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="50" width="60" style="margin:0 10px;" />
-  </a>
-  <a href="https://www.facebook.com/share/1DVJX1CmFa/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="50" width="60" style="margin:0 10px;" />
-  </a>
-  <a href="https://www.instagram.com/kareem_aboalnoor" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="50" width="60" style="margin:0 10px;" />
-  </a>
-  <a href="mailto:kareemaboalnoor8@gmail.com" target="_blank">
-    <img src="https://img.icons8.com/doodle/2x/gmail-new.png" alt="Gmail" style="width:43px; height:43px; margin:0 10px;" />
-  </a>
+
+<a href="https://www.linkedin.com/in/kareem-aboalnoor-a14a562b1" target="_blank">
+  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
+       alt="LinkedIn"
+       width="50" />
+</a>
+
+<a href="https://www.facebook.com/share/1DVJX1CmFa/" target="_blank">
+  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg"
+       alt="Facebook"
+       width="50" />
+</a>
+
+<a href="https://www.instagram.com/kareem_aboalnoor" target="_blank">
+  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
+       alt="Instagram"
+       width="50" />
+</a>
+
+<a href="mailto:kareemaboalnoor8@gmail.com" target="_blank">
+  <img src="https://img.icons8.com/doodle/2x/gmail-new.png"
+       alt="Gmail"
+       width="50" />
+</a>
+
 </p>
 
 
